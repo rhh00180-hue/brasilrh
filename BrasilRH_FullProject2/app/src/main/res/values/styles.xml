@@ -1,0 +1,1 @@
+<resources>\n    <style name="Theme.App" parent="Theme.AppCompat.Light.NoActionBar">\n        <item name="android:statusBarColor">#1976D2</item>\n    </style>\n</resources>

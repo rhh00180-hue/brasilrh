@@ -1,0 +1,1 @@
+rootProject.name = "BrasilRH"\ninclude(":app")\n
